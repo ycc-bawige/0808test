@@ -13,3 +13,4 @@ int main()
     }
 }
 
+//第一周:這周建置好了VS Code ，也學會了上傳程式碼到GitHub
